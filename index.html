@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>环中国边境线地图</title>
+    <!-- 引入 Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <!-- 引入自定义 CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+    <!-- 控制面板 -->
+    <div id="control-panel">
+        <h3>模拟行程</h3>
+        <div class="control-group">
+            <label for="start-location">起点:</label>
+            <select id="start-location"></select>
+        </div>
+        <div class="control-group">
+            <label>方向:</label>
+            <div class="direction-options">
+                <label><input type="radio" name="direction" value="clockwise" checked> 顺时针</label>
+                <label><input type="radio" name="direction" value="counterclockwise"> 逆时针</label>
+            </div>
+        </div>
+        <div class="control-group">
+            <button id="start-btn">开始</button>
+            <button id="stop-btn">停止</button>
+            <button id="reset-btn">重置</button>
+        </div>
+        <div class="control-group">
+            <label for="speed">速度:</label>
+            <input type="range" id="speed" min="1" max="10" value="1">
+            <span id="speed-value">1</span>
+        </div>
+    </div>
+    
+    <!-- 地图容器 -->
+    <div id="map"></div>
+    
+    <!-- 引入 Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <!-- 引入自定义 JS -->
+    <script src="js/map.js"></script>
+</body>
+</html>
